@@ -1,0 +1,9 @@
+Check_ID,Check_Name,Target_Scope,Raw_Flagged_Count,Processed_Flagged_Count,Status,Action_Taken
+VAL-01,Duplicate Records Check,"Primary Keys (FY, Ministry, Dept)",0,0,PASS,Deduplicated by cleaning pipeline.
+VAL-02,Missing Ministry Attribute,Ministry Column,0,0,PASS,Validated 100% presence.
+VAL-03,Missing Financial Year,Financial_Year Column,0,0,PASS,Normalized & validated FY dates.
+VAL-04,Negative Expenditure Check,All Monetary Values (INR Cr),0,0,PASS,Verified zero negative expenditure rows.
+VAL-05,Zero Budget Allocation Check,Budget_Estimate == 0,0,0,PASS,Flagged & verified no zero allocation gaps.
+VAL-06,Actual > Revised Estimate Override,Actual_Expenditure > Revised_Estimate,45,45,FLAGGED_FOR_AUDIT,Retained for analysis; represents supplementary grants.
+VAL-07,Actual > Budget Estimate (Over-delivery),Actual_Expenditure > Budget_Estimate,19,19,FLAGGED_FOR_AUDIT,Retained for analysis; represents emergency/mid-year fund expansion.
+VAL-08,Unexpected Ministry Names Check,Ministry Entity Standardization,75,0,PASS,Mapped historical ministry name shifts into unified entities.

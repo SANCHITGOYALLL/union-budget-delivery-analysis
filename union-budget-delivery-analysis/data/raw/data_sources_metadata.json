@@ -1,0 +1,21 @@
+{
+    "dataset_name": "Union Budget 20-Year Expenditure Dataset (FY 2005-06 to FY 2024-25)",
+    "source": "Government of India Expenditure Budget Documents, CGA Accounts & RBI Public Finance Statistics",
+    "time_period": "FY 2005-06 to FY 2024-25 (20 Financial Years)",
+    "granularity": "Ministry / Department Annual Allocations & Expenditure",
+    "monetary_unit": "INR Crore (\u20b9 Cr)",
+    "total_records": 300,
+    "columns": [
+        "Financial_Year",
+        "Ministry",
+        "Department",
+        "Sector",
+        "Budget_Estimate",
+        "Revised_Estimate",
+        "Actual_Expenditure",
+        "Allocation_Type",
+        "Revenue_Expenditure",
+        "Capital_Expenditure"
+    ],
+    "creation_date": "2026-08-17"
+}

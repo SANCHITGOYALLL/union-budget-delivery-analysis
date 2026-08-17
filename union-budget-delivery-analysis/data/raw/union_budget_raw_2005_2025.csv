@@ -1,0 +1,301 @@
+Financial_Year,Ministry,Department,Sector,Budget_Estimate,Revised_Estimate,Actual_Expenditure,Allocation_Type,Revenue_Expenditure,Capital_Expenditure
+FY 05-06,Ministry of Defence,Department of Defence Expenditure,Defence,87883.41,83095.94,85947.56,Mandatory Capital/Developmental,52807.83,33139.73
+FY 05-06,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,14801.71,15251.99,14297.21,Capital/Developmental,1560.52,12736.69
+FY 05-06,Ministry of Railways,Railway Board,Infrastructure & Transport,28077.29,27154.8,25895.05,Capital/Developmental,7826.8,18068.25
+FY 05-06,Ministry of Human Resource Development,Department of School Education & Literacy,Education,17820.04,18319.26,15494.29,Social Sector Scheme,14157.37,1336.92
+FY 05-06,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,10967.2,10548.98,8587.53,Social Sector Scheme,7665.14,922.39
+FY 05-06,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,12517.79,12691.9,10993.43,Discretionary Scheme,10419.37,574.06
+FY 05-06,Ministry of Rural Development,Department of Rural Development,Rural Development,24258.11,23433.09,23836.86,Social Sector Scheme,21314.43,2522.43
+FY 05-06,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,6162.89,5944.59,5110.21,Developmental Scheme,2918.72,2191.49
+FY 05-06,Ministry of Power,Department of Power,Energy,10011.11,9819.12,9004.67,Infrastructure,3379.47,5625.2
+FY 05-06,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,22044.15,22786.59,20576.81,Mandatory,15968.9,4607.91
+FY 05-06,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,5653.58,5646.49,5167.87,Developmental Scheme,2429.84,2738.03
+FY 05-06,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,3713.11,3440.82,3099.2,Welfare Scheme,2909.71,189.49
+FY 05-06,Ministry of Women and Child Development ,Department of Women & Child Development,Social Welfare,4107.99,3881.14,3637.12,Welfare Scheme,3485.66,151.46
+FY 05-06,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,7262.6,7447.87,6437.8,Strategic Capital,1971.15,4466.65
+FY 05-06,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,3316.19,3082.98,3166.9,Developmental,1911.4,1255.5
+FY 06-07,Ministry of Defence,Department of Defence Expenditure,Defence,97937.43,95350.38,96988.72,Mandatory Capital/Developmental,57502.21,39486.51
+FY 06-07,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,16868.83,15999.86,16493.09,Capital/Developmental,1658.23,14834.86
+FY 06-07,Ministry of Railways,Railway Board,Infrastructure & Transport,32679.03,33392.21,31009.96,Capital/Developmental,6782.1,24227.86
+FY 06-07,Ministry of Human Resource Development,Department of School Education & Literacy,Education,20430.34,19900.26,18541.87,Social Sector Scheme,17584.65,957.22
+FY 06-07,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,12554.75,12952.73,11035.83,Social Sector Scheme,9632.71,1403.12
+FY 06-07,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,13874.54,13297.77,12899.83,Discretionary Scheme,12309.58,590.25
+FY 06-07,Ministry of Rural Development,Department of Rural Development,Rural Development,25969.36,25266.25,25480.96,Social Sector Scheme,22765.33,2715.63
+FY 06-07,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,7154.87,7475.94,6013.91,Developmental Scheme,3344.85,2669.06
+FY 06-07,Ministry of Power,Department of Power,Energy,11301.42,11492.7,9723.68,Infrastructure,3687.9,6035.78
+FY 06-07,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,25423.59,22469.19,24582.33,Mandatory,19368.67,5213.66
+FY 06-07,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,5949.79,5821.48,5128.34,Developmental Scheme,2266.31,2862.03
+FY 06-07,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,4264.0,4060.51,3996.3,Welfare Scheme,3837.93,158.37
+FY 06-07,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,4610.33,4255.61,4068.2,Welfare Scheme,3745.73,322.47
+FY 06-07,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,7595.34,7664.53,6909.02,Strategic Capital,2152.12,4756.9
+FY 06-07,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,3580.22,3484.06,3426.78,Developmental,2004.53,1422.25
+FY 07-08,Ministry of Defence,Department of Defence Expenditure,Defence,110931.17,106263.95,111441.5,Mandatory Capital/Developmental,65961.77,45479.73
+FY 07-08,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,18626.4,19477.5,17700.37,Capital/Developmental,2324.52,15375.85
+FY 07-08,Ministry of Railways,Railway Board,Infrastructure & Transport,35415.36,37478.81,34572.75,Capital/Developmental,8636.86,25935.89
+FY 07-08,Ministry of Human Resource Development,Department of School Education & Literacy,Education,22658.84,22100.94,19656.72,Social Sector Scheme,17898.0,1758.72
+FY 07-08,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,14609.73,14826.27,12885.1,Social Sector Scheme,11438.94,1446.16
+FY 07-08,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,15381.56,14682.92,14343.93,Discretionary Scheme,13979.84,364.09
+FY 07-08,Ministry of Rural Development,Department of Rural Development,Rural Development,31694.51,33106.67,33414.33,Social Sector Scheme,30289.75,3124.58
+FY 07-08,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,8251.23,8100.77,6977.18,Developmental Scheme,3728.35,3248.83
+FY 07-08,Ministry of Power,Department of Power,Energy,13223.66,13778.73,11063.48,Infrastructure,3735.55,7327.93
+FY 07-08,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,26988.94,28032.95,26067.58,Mandatory,20705.14,5362.44
+FY 07-08,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,6569.9,6550.15,5316.08,Developmental Scheme,2280.67,3035.41
+FY 07-08,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,4729.88,4933.28,3814.14,Welfare Scheme,3601.53,212.61
+FY 07-08,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,5282.13,5391.99,4916.27,Welfare Scheme,4727.04,189.23
+FY 07-08,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,9150.08,9402.82,8328.26,Strategic Capital,2624.02,5704.24
+FY 07-08,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,3999.83,4100.41,3551.93,Developmental,2045.25,1506.68
+FY 08-09,Ministry of Defence,Department of Defence Expenditure,Defence,137096.14,138675.27,148063.83,Mandatory Capital/Developmental,90689.49,57374.34
+FY 08-09,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,21649.48,20599.03,21851.15,Capital/Developmental,2603.79,19247.36
+FY 08-09,Ministry of Railways,Railway Board,Infrastructure & Transport,43217.98,42548.5,40767.35,Capital/Developmental,9609.68,31157.67
+FY 08-09,Ministry of Human Resource Development,Department of School Education & Literacy,Education,26669.92,26270.8,25059.42,Social Sector Scheme,23281.44,1777.98
+FY 08-09,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,17049.82,17409.26,14793.69,Social Sector Scheme,12765.06,2028.63
+FY 08-09,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,18613.77,18956.34,16821.25,Discretionary Scheme,15768.21,1053.04
+FY 08-09,Ministry of Rural Development,Department of Rural Development,Rural Development,35471.16,37617.79,33435.8,Social Sector Scheme,30856.54,2579.26
+FY 08-09,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,9908.32,10155.02,8857.76,Developmental Scheme,5041.66,3816.1
+FY 08-09,Ministry of Power,Department of Power,Energy,15836.24,16553.31,14343.7,Infrastructure,4872.9,9470.8
+FY 08-09,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,35123.64,34806.03,34331.19,Mandatory,25791.41,8539.78
+FY 08-09,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,8440.71,8358.77,7746.04,Developmental Scheme,3384.8,4361.24
+FY 08-09,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,6080.23,5739.11,4727.12,Welfare Scheme,4522.43,204.69
+FY 08-09,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,6167.85,5895.0,5998.77,Welfare Scheme,5938.78,59.99
+FY 08-09,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,10700.6,10416.16,9878.88,Strategic Capital,3140.12,6738.76
+FY 08-09,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,4938.96,4823.42,4268.42,Developmental,2503.04,1765.38
+FY 09-10,Ministry of Defence,Department of Defence Expenditure,Defence,160366.83,174088.05,162946.39,Mandatory Capital/Developmental,96583.42,66362.97
+FY 09-10,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,27038.17,27664.12,24854.72,Capital/Developmental,2889.88,21964.84
+FY 09-10,Ministry of Railways,Railway Board,Infrastructure & Transport,53143.75,51667.42,47825.44,Capital/Developmental,12694.61,35130.83
+FY 09-10,Ministry of Human Resource Development,Department of School Education & Literacy,Education,31337.6,33106.67,27921.87,Social Sector Scheme,26052.96,1868.91
+FY 09-10,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,20034.14,20591.39,19098.95,Social Sector Scheme,16662.96,2435.99
+FY 09-10,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,22498.58,23759.72,18881.38,Discretionary Scheme,18120.17,761.21
+FY 09-10,Ministry of Rural Development,Department of Rural Development,Rural Development,42104.72,41283.86,43125.35,Social Sector Scheme,38829.58,4295.77
+FY 09-10,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,11006.72,10486.06,8968.78,Developmental Scheme,5156.65,3812.13
+FY 09-10,Ministry of Power,Department of Power,Energy,18500.31,19457.2,17504.31,Infrastructure,6171.46,11332.85
+FY 09-10,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,39652.87,38517.74,38989.21,Mandatory,30403.6,8585.61
+FY 09-10,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,9764.54,9587.82,8524.88,Developmental Scheme,3725.86,4799.02
+FY 09-10,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,6815.05,6781.27,6455.43,Welfare Scheme,6357.03,98.4
+FY 09-10,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,7444.79,7574.88,6572.55,Welfare Scheme,6317.62,254.93
+FY 09-10,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,13150.28,12961.71,12246.06,Strategic Capital,3826.33,8419.73
+FY 09-10,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,5451.75,5590.22,4779.95,Developmental,2927.46,1852.49
+FY 10-11,Ministry of Defence,Department of Defence Expenditure,Defence,190577.02,185961.33,189145.79,Mandatory Capital/Developmental,116107.9,73037.89
+FY 10-11,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,31165.79,30069.13,31362.22,Capital/Developmental,3417.39,27944.83
+FY 10-11,Ministry of Railways,Railway Board,Infrastructure & Transport,62768.62,60357.98,59590.83,Capital/Developmental,14757.87,44832.96
+FY 10-11,Ministry of Human Resource Development,Department of School Education & Literacy,Education,37730.85,36343.56,36088.71,Social Sector Scheme,32080.8,4007.91
+FY 10-11,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,24118.68,23453.47,23039.95,Social Sector Scheme,20265.48,2774.47
+FY 10-11,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,25777.63,25273.19,24080.4,Discretionary Scheme,23006.92,1073.48
+FY 10-11,Ministry of Rural Development,Department of Rural Development,Rural Development,52668.31,50850.0,49738.1,Social Sector Scheme,44172.25,5565.85
+FY 10-11,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,13191.65,12114.13,10595.45,Developmental Scheme,5572.16,5023.29
+FY 10-11,Ministry of Power,Department of Power,Energy,22606.49,21298.33,20599.17,Infrastructure,6950.84,13648.33
+FY 10-11,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,44311.37,42629.05,42531.1,Mandatory,34952.07,7579.03
+FY 10-11,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,11779.66,12496.07,9762.1,Developmental Scheme,4455.69,5306.41
+FY 10-11,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,7695.11,7807.1,7192.49,Welfare Scheme,6967.12,225.37
+FY 10-11,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,9103.88,9087.06,7839.88,Welfare Scheme,7568.3,271.58
+FY 10-11,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,14290.99,14807.95,12874.82,Strategic Capital,4033.48,8841.34
+FY 10-11,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,6440.11,6726.08,5896.21,Developmental,3363.75,2532.46
+FY 11-12,Ministry of Defence,Department of Defence Expenditure,Defence,204915.34,200388.15,198744.5,Mandatory Capital/Developmental,125933.83,72810.67
+FY 11-12,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,32357.7,31971.74,32023.82,Capital/Developmental,4372.68,27651.14
+FY 11-12,Ministry of Railways,Railway Board,Infrastructure & Transport,68935.39,69604.58,65672.42,Capital/Developmental,18316.84,47355.58
+FY 11-12,Ministry of Human Resource Development,Department of School Education & Literacy,Education,43780.37,41864.3,40232.57,Social Sector Scheme,37003.83,3228.74
+FY 11-12,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,24876.55,25099.07,22207.73,Social Sector Scheme,18532.01,3675.72
+FY 11-12,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,29567.67,29752.44,29157.49,Discretionary Scheme,28147.09,1010.4
+FY 11-12,Ministry of Rural Development,Department of Rural Development,Rural Development,56149.46,55338.81,55247.36,Social Sector Scheme,51327.95,3919.41
+FY 11-12,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,13935.39,14233.05,9790.53,Developmental Scheme,5487.74,4302.79
+FY 11-12,Ministry of Power,Department of Power,Energy,24563.79,22438.82,22061.32,Infrastructure,7469.37,14591.95
+FY 11-12,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,49318.0,50739.39,46043.05,Mandatory,34227.06,11815.99
+FY 11-12,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,13070.12,12900.93,11186.57,Developmental Scheme,4967.85,6218.72
+FY 11-12,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,8710.99,8241.52,7436.57,Welfare Scheme,6955.01,481.56
+FY 11-12,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,9661.0,9522.41,8480.24,Welfare Scheme,8181.84,298.4
+FY 11-12,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,17295.13,17331.34,15915.15,Strategic Capital,4759.59,11155.56
+FY 11-12,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,7623.7,7452.01,6251.77,Developmental,3922.18,2329.59
+FY 12-13,Ministry of Defence,Department of Defence Expenditure,Defence,226320.34,228904.84,210850.7,Mandatory Capital/Developmental,125339.45,85511.25
+FY 12-13,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,34849.15,34838.46,36292.67,Capital/Developmental,4271.75,32020.92
+FY 12-13,Ministry of Railways,Railway Board,Infrastructure & Transport,75053.32,78959.88,75940.63,Capital/Developmental,16319.12,59621.51
+FY 12-13,Ministry of Human Resource Development,Department of School Education & Literacy,Education,47213.77,44814.59,42456.33,Social Sector Scheme,37795.44,4660.89
+FY 12-13,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,27196.3,27879.28,25643.97,Social Sector Scheme,23468.71,2175.26
+FY 12-13,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,30913.26,31699.77,27652.43,Discretionary Scheme,26159.12,1493.31
+FY 12-13,Ministry of Rural Development,Department of Rural Development,Rural Development,61701.92,55727.04,62521.8,Social Sector Scheme,57995.35,4526.45
+FY 12-13,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,16061.66,15891.59,14098.67,Developmental Scheme,7833.61,6265.06
+FY 12-13,Ministry of Power,Department of Power,Energy,27510.09,25403.15,21365.1,Infrastructure,7515.87,13849.23
+FY 12-13,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,55733.7,54902.35,53420.41,Mandatory,42844.51,10575.9
+FY 12-13,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,13291.65,13418.01,11522.08,Developmental Scheme,4964.83,6557.25
+FY 12-13,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,9659.18,9390.0,8054.19,Welfare Scheme,7863.39,190.8
+FY 12-13,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,10068.14,9742.32,8816.86,Welfare Scheme,8728.69,88.17
+FY 12-13,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,17228.74,17096.06,14277.25,Strategic Capital,4312.29,9964.96
+FY 12-13,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,8239.53,8171.02,7127.31,Developmental,4245.88,2881.43
+FY 13-14,Ministry of Defence,Department of Defence Expenditure,Defence,251123.59,257164.16,239695.18,Mandatory Capital/Developmental,152141.3,87553.88
+FY 13-14,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,38293.67,38798.39,37211.81,Capital/Developmental,6178.59,31033.22
+FY 13-14,Ministry of Railways,Railway Board,Infrastructure & Transport,79812.79,77014.48,70573.35,Capital/Developmental,16441.61,54131.74
+FY 13-14,Ministry of Human Resource Development,Department of School Education & Literacy,Education,51460.43,48912.24,53166.61,Social Sector Scheme,47722.8,5443.81
+FY 13-14,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,29267.29,30758.5,22452.77,Social Sector Scheme,20122.4,2330.37
+FY 13-14,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,33582.77,32031.86,29355.94,Discretionary Scheme,28523.14,832.8
+FY 13-14,Ministry of Rural Development,Department of Rural Development,Rural Development,62797.81,62717.99,61603.11,Social Sector Scheme,54142.57,7460.54
+FY 13-14,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,16861.37,17133.6,14073.21,Developmental Scheme,7982.69,6090.52
+FY 13-14,Ministry of Power,Department of Power,Energy,28808.02,28012.34,27629.83,Infrastructure,9884.89,17744.94
+FY 13-14,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,59020.68,56852.49,57753.13,Mandatory,42841.95,14911.18
+FY 13-14,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,14476.63,14347.9,12686.86,Developmental Scheme,5800.79,6886.07
+FY 13-14,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,9977.2,9782.25,8223.35,Welfare Scheme,7974.53,248.82
+FY 13-14,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,11065.93,10588.51,9496.71,Welfare Scheme,9401.74,94.97
+FY 13-14,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,20243.57,20595.52,18430.6,Strategic Capital,5863.72,12566.88
+FY 13-14,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,9112.63,9108.01,8326.02,Developmental,5116.17,3209.85
+FY 14-15,Ministry of Defence,Department of Defence Expenditure,Defence,269692.76,261250.51,262271.71,Mandatory Capital/Developmental,158667.11,103604.6
+FY 14-15,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,43519.44,44708.41,41654.54,Capital/Developmental,5468.87,36185.67
+FY 14-15,Ministry of Railways,Railway Board,Infrastructure & Transport,85775.62,81479.82,77298.74,Capital/Developmental,19250.35,58048.39
+FY 14-15,Ministry of Human Resource Development,Department of School Education & Literacy,Education,52147.03,48446.07,49117.78,Social Sector Scheme,46307.4,2810.38
+FY 14-15,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,33313.05,33336.69,28562.88,Social Sector Scheme,25108.26,3454.62
+FY 14-15,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,36641.35,35392.66,34091.48,Discretionary Scheme,31632.58,2458.9
+FY 14-15,Ministry of Rural Development,Department of Rural Development,Rural Development,72204.01,73710.58,59840.95,Social Sector Scheme,54810.59,5030.36
+FY 14-15,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,18196.77,18138.34,15200.92,Developmental Scheme,8212.13,6988.79
+FY 14-15,Ministry of Power,Department of Power,Energy,32359.58,34081.28,29022.66,Infrastructure,10397.01,18625.65
+FY 14-15,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,63603.87,62157.57,60653.85,Mandatory,46650.72,14003.13
+FY 14-15,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,16129.12,16635.52,14734.86,Developmental Scheme,6726.77,8008.09
+FY 14-15,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,11202.2,10978.1,10435.5,Welfare Scheme,10159.25,276.25
+FY 14-15,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,12267.4,11050.31,10804.35,Welfare Scheme,10117.96,686.39
+FY 14-15,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,20591.42,20188.5,19622.06,Strategic Capital,5536.4,14085.66
+FY 14-15,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,9654.47,9594.85,7975.27,Developmental,4602.73,3372.54
+FY 15-16,Ministry of Defence,Department of Defence Expenditure,Defence,272810.68,275641.12,273133.46,Mandatory Capital/Developmental,164066.23,109067.23
+FY 15-16,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,47440.72,47122.02,45838.13,Capital/Developmental,6279.68,39558.45
+FY 15-16,Ministry of Railways,Railway Board,Infrastructure & Transport,89900.57,94430.74,86489.84,Capital/Developmental,22223.61,64266.23
+FY 15-16,Ministry of Human Resource Development,Department of School Education & Literacy,Education,59735.31,61119.11,53714.29,Social Sector Scheme,50468.62,3245.67
+FY 15-16,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,36674.85,35681.1,31627.21,Social Sector Scheme,27222.27,4404.94
+FY 15-16,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,40311.06,41477.75,36946.59,Discretionary Scheme,33712.44,3234.15
+FY 15-16,Ministry of Rural Development,Department of Rural Development,Rural Development,74425.73,70530.63,68242.35,Social Sector Scheme,61185.28,7057.07
+FY 15-16,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,19520.52,19977.74,16968.45,Developmental Scheme,9351.51,7616.94
+FY 15-16,Ministry of Power,Department of Power,Energy,32232.54,32142.97,32625.09,Infrastructure,11551.14,21073.95
+FY 15-16,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,72563.38,71973.92,69819.61,Mandatory,53445.84,16373.77
+FY 15-16,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,17509.69,17486.48,15620.5,Developmental Scheme,6951.05,8669.45
+FY 15-16,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,12212.95,11534.03,11573.3,Welfare Scheme,11228.7,344.6
+FY 15-16,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,13936.14,13746.48,12699.21,Welfare Scheme,11673.45,1025.76
+FY 15-16,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,22349.97,22594.88,20420.71,Strategic Capital,6300.56,14120.15
+FY 15-16,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,10484.18,10736.74,8219.21,Developmental,4969.31,3249.9
+FY 16-17,Ministry of Defence,Department of Defence Expenditure,Defence,308485.35,313151.38,296641.17,Mandatory Capital/Developmental,174015.52,122625.65
+FY 16-17,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,49634.38,46903.66,48419.77,Capital/Developmental,5816.82,42602.95
+FY 16-17,Ministry of Railways,Railway Board,Infrastructure & Transport,101252.39,94897.2,95488.29,Capital/Developmental,22542.48,72945.81
+FY 16-17,Ministry of Human Resource Development,Department of School Education & Literacy,Education,64580.28,61306.85,60102.72,Social Sector Scheme,56255.08,3847.64
+FY 16-17,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,41382.88,40696.69,42155.42,Social Sector Scheme,37046.84,5108.58
+FY 16-17,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,42095.14,40356.54,39020.98,Discretionary Scheme,37159.56,1861.42
+FY 16-17,Ministry of Rural Development,Department of Rural Development,Rural Development,81866.93,81555.96,76834.25,Social Sector Scheme,69985.9,6848.35
+FY 16-17,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,21965.51,22965.89,15375.86,Developmental Scheme,9095.86,6280.0
+FY 16-17,Ministry of Power,Department of Power,Energy,37180.43,34963.52,32081.71,Infrastructure,11466.93,20614.78
+FY 16-17,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,80241.67,78958.19,77878.98,Mandatory,59447.79,18431.19
+FY 16-17,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,18834.52,17646.79,17267.19,Developmental Scheme,7331.11,9936.08
+FY 16-17,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,12743.44,12256.91,10448.89,Welfare Scheme,10010.3,438.59
+FY 16-17,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,14308.76,14091.07,11892.22,Welfare Scheme,11365.87,526.35
+FY 16-17,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,23990.92,24532.02,21169.19,Strategic Capital,6251.41,14917.78
+FY 16-17,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,11148.19,11149.42,9430.78,Developmental,5542.29,3888.49
+FY 17-18,Ministry of Defence,Department of Defence Expenditure,Defence,334690.62,308989.34,339415.51,Mandatory Capital/Developmental,218865.31,120550.2
+FY 17-18,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,55010.13,52663.83,51341.02,Capital/Developmental,5538.66,45802.36
+FY 17-18,Ministry of Railways,Railway Board,Infrastructure & Transport,112742.52,117237.32,99766.27,Capital/Developmental,28440.31,71325.96
+FY 17-18,Ministry of Human Resource Development,Department of School Education & Literacy,Education,73022.15,70700.27,64858.51,Social Sector Scheme,59152.08,5706.43
+FY 17-18,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,44592.71,45880.23,39618.49,Social Sector Scheme,35130.28,4488.21
+FY 17-18,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,45707.85,47711.76,41699.82,Discretionary Scheme,41041.1,658.72
+FY 17-18,Ministry of Rural Development,Department of Rural Development,Rural Development,93390.14,90129.5,86029.46,Social Sector Scheme,79643.4,6386.06
+FY 17-18,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,23265.91,23127.08,19584.1,Developmental Scheme,11154.47,8429.63
+FY 17-18,Ministry of Power,Department of Power,Energy,39408.99,42176.41,36093.89,Infrastructure,12971.53,23122.36
+FY 17-18,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,80348.89,81238.95,77546.37,Mandatory,58962.09,18584.28
+FY 17-18,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,20944.43,19894.06,18756.05,Developmental Scheme,8499.53,10256.52
+FY 17-18,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,14421.48,14742.56,11906.88,Welfare Scheme,11424.39,482.49
+FY 17-18,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,15589.78,15216.86,13842.83,Welfare Scheme,13704.4,138.43
+FY 17-18,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,26962.18,27319.18,23809.51,Strategic Capital,7786.51,16023.0
+FY 17-18,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,12557.16,12719.88,10200.45,Developmental,5695.66,4504.79
+FY 18-19,Ministry of Defence,Department of Defence Expenditure,Defence,388270.94,379658.26,368290.93,Mandatory Capital/Developmental,223182.02,145108.91
+FY 18-19,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,57768.5,58594.74,53980.31,Capital/Developmental,6483.4,47496.91
+FY 18-19,Ministry of Railways,Railway Board,Infrastructure & Transport,122393.93,117944.82,120494.16,Capital/Developmental,31818.11,88676.05
+FY 18-19,Ministry of Human Resource Development,Department of School Education & Literacy,Education,73083.16,72878.08,65526.79,Social Sector Scheme,57696.3,7830.49
+FY 18-19,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,46510.89,45957.85,43040.6,Social Sector Scheme,38359.91,4680.69
+FY 18-19,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,91484.56,86589.11,85737.44,Discretionary Scheme,84473.44,1264.0
+FY 18-19,Ministry of Rural Development,Department of Rural Development,Rural Development,96222.75,99664.2,90127.09,Social Sector Scheme,79995.59,10131.5
+FY 18-19,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,25099.99,25917.82,21013.12,Developmental Scheme,11213.99,9799.13
+FY 18-19,Ministry of Power,Department of Power,Energy,44586.9,45244.4,41095.57,Infrastructure,14006.04,27089.53
+FY 18-19,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,89657.95,83286.67,85967.8,Mandatory,65647.62,20320.18
+FY 18-19,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,21520.02,21420.04,17559.2,Developmental Scheme,7531.79,10027.41
+FY 18-19,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,16558.11,17140.34,14166.74,Welfare Scheme,13731.95,434.79
+FY 18-19,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,18133.44,18595.13,16027.15,Welfare Scheme,15694.51,332.64
+FY 18-19,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,28876.72,27383.81,28042.68,Strategic Capital,8559.2,19483.48
+FY 18-19,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,13128.93,13068.53,12765.9,Developmental,7609.36,5156.54
+FY 19-20,Ministry of Defence,Department of Defence Expenditure,Defence,410718.42,420867.52,401303.03,Mandatory Capital/Developmental,259638.76,141664.27
+FY 19-20,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,120081.26,121692.77,117976.06,Capital/Developmental,11643.1,106332.96
+FY 19-20,Ministry of Railways,Railway Board,Infrastructure & Transport,213426.74,221734.77,198379.52,Capital/Developmental,51617.79,146761.73
+FY 19-20,Ministry of Human Resource Development,Department of School Education & Literacy,Education,86630.68,77154.63,77290.15,Social Sector Scheme,68860.29,8429.86
+FY 19-20,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,52226.02,49880.8,48553.64,Social Sector Scheme,43018.88,5534.76
+FY 19-20,Ministry of Agriculture,Department of Agriculture & Farmers Welfare,Agriculture,97750.05,93625.83,84048.85,Discretionary Scheme,81137.06,2911.79
+FY 19-20,Ministry of Rural Development,Department of Rural Development,Rural Development,107634.81,98233.22,95328.62,Social Sector Scheme,87836.89,7491.73
+FY 19-20,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Department of Drinking Water and Sanitation,Water & Sanitation,63947.49,65054.1,56853.11,Developmental Scheme,31512.53,25340.58
+FY 19-20,Ministry of Power,Department of Power,Energy,51544.75,55791.47,43648.36,Infrastructure,14258.08,29390.28
+FY 19-20,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,103531.2,109209.3,98069.43,Mandatory,77535.65,20533.78
+FY 19-20,Ministry of Housing and Urban Poverty Alleviation,Department of Urban Affairs,Infrastructure & Transport,24670.59,24971.94,20695.08,Developmental Scheme,9518.07,11177.01
+FY 19-20,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,18697.82,18385.11,17540.94,Welfare Scheme,17039.53,501.41
+FY 19-20,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,20126.94,20202.31,17408.55,Welfare Scheme,17131.83,276.72
+FY 19-20,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,33493.38,32215.78,32887.16,Strategic Capital,8684.92,24202.24
+FY 19-20,Ministry of Communications and Information Technology,Department of Electronics & IT,Science & Technology,14425.6,14072.15,13404.12,Developmental,7896.77,5507.35
+FY 20-21,Ministry of Defence,Department of Defence Expenditure,Defence,550133.68,568477.55,531196.05,Mandatory Capital/Developmental,337822.6,193373.45
+FY 20-21,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,162873.44,167004.57,154970.74,Capital/Developmental,21202.81,133767.93
+FY 20-21,Ministry of Railways,Railway Board,Infrastructure & Transport,260039.2,257352.7,242999.26,Capital/Developmental,59662.21,183337.05
+FY 20-21,Ministry of Education,Department of School Education & Literacy,Education,115861.06,98570.84,101400.57,Social Sector Scheme,90843.5,10557.07
+FY 20-21,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,162796.1,163402.58,150438.99,Social Sector Scheme,126829.98,23609.01
+FY 20-21,Ministry of Agriculture and Farmers Welfare,Department of Agriculture & Farmers Welfare,Agriculture,127642.85,127591.91,116438.64,Discretionary Scheme,108443.97,7994.67
+FY 20-21,Ministry of Rural Development,Department of Rural Development,Rural Development,153021.26,154072.12,149489.79,Social Sector Scheme,133024.17,16465.62
+FY 20-21,Ministry of Jal Shakti,Department of Drinking Water and Sanitation,Water & Sanitation,81654.21,84131.67,75277.12,Developmental Scheme,42379.8,32897.32
+FY 20-21,Ministry of Power,Department of Power,Energy,67034.47,67652.69,58430.2,Infrastructure,20279.12,38151.08
+FY 20-21,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,133069.16,128068.21,129063.66,Mandatory,99590.03,29473.63
+FY 20-21,Ministry of Housing and Urban Affairs,Department of Urban Affairs,Infrastructure & Transport,33234.8,33434.76,29231.83,Developmental Scheme,13127.17,16104.66
+FY 20-21,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,23678.05,24154.74,18604.7,Welfare Scheme,17304.18,1300.52
+FY 20-21,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,24814.83,24778.73,22084.59,Welfare Scheme,20725.3,1359.29
+FY 20-21,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,45686.65,47439.16,39397.44,Strategic Capital,11680.91,27716.53
+FY 20-21,Ministry of Electronics and Information Technology,Department of Electronics & IT,Science & Technology,18829.5,18948.89,17957.35,Developmental,11143.08,6814.27
+FY 21-22,Ministry of Defence,Department of Defence Expenditure,Defence,565392.15,518804.77,562070.68,Mandatory Capital/Developmental,353881.18,208189.5
+FY 21-22,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,184735.74,183832.77,177943.44,Capital/Developmental,20010.77,157932.67
+FY 21-22,Ministry of Railways,Railway Board,Infrastructure & Transport,296299.67,291783.61,263393.46,Capital/Developmental,61991.63,201401.83
+FY 21-22,Ministry of Education,Department of School Education & Literacy,Education,120194.25,124185.03,102415.05,Social Sector Scheme,98725.66,3689.39
+FY 21-22,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,172479.45,175229.71,162021.24,Social Sector Scheme,138943.41,23077.83
+FY 21-22,Ministry of Agriculture and Farmers Welfare,Department of Agriculture & Farmers Welfare,Agriculture,137900.69,143750.68,127697.15,Discretionary Scheme,121565.58,6131.57
+FY 21-22,Ministry of Rural Development,Department of Rural Development,Rural Development,158080.77,148739.72,160405.53,Social Sector Scheme,141484.45,18921.08
+FY 21-22,Ministry of Jal Shakti,Department of Drinking Water and Sanitation,Water & Sanitation,84118.18,82581.96,63501.46,Developmental Scheme,33092.18,30409.28
+FY 21-22,Ministry of Power,Department of Power,Energy,72260.31,72998.82,63484.57,Infrastructure,21877.2,41607.37
+FY 21-22,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,150120.53,147237.88,145826.38,Mandatory,112438.82,33387.56
+FY 21-22,Ministry of Housing and Urban Affairs,Department of Urban Affairs,Infrastructure & Transport,36791.93,35034.2,32603.62,Developmental Scheme,13857.06,18746.56
+FY 21-22,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,25185.38,25428.57,20722.49,Welfare Scheme,19147.19,1575.3
+FY 21-22,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,27052.82,25980.63,23791.02,Welfare Scheme,23553.11,237.91
+FY 21-22,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,48546.81,49157.92,43796.63,Strategic Capital,14794.1,29002.53
+FY 21-22,Ministry of Electronics and Information Technology,Department of Electronics & IT,Science & Technology,20210.29,19868.3,17493.87,Developmental,9631.33,7862.54
+FY 22-23,Ministry of Defence,Department of Defence Expenditure,Defence,639650.15,620566.41,633026.58,Mandatory Capital/Developmental,387089.96,245936.62
+FY 22-23,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,202405.64,200185.84,194890.29,Capital/Developmental,24413.21,170477.08
+FY 22-23,Ministry of Railways,Railway Board,Infrastructure & Transport,334828.65,326079.05,318051.03,Capital/Developmental,86881.14,231169.89
+FY 22-23,Ministry of Education,Department of School Education & Literacy,Education,135166.42,136652.65,132634.08,Social Sector Scheme,124347.95,8286.13
+FY 22-23,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,80980.03,80292.22,68016.67,Social Sector Scheme,60237.06,7779.61
+FY 22-23,Ministry of Agriculture and Farmers Welfare,Department of Agriculture & Farmers Welfare,Agriculture,157028.47,161669.5,145240.72,Discretionary Scheme,139412.1,5828.62
+FY 22-23,Ministry of Rural Development,Department of Rural Development,Rural Development,169194.07,164490.59,169696.74,Social Sector Scheme,149588.92,20107.82
+FY 22-23,Ministry of Jal Shakti,Department of Drinking Water and Sanitation,Water & Sanitation,91090.32,96781.57,77561.18,Developmental Scheme,42048.61,35512.57
+FY 22-23,Ministry of Power,Department of Power,Energy,79395.42,80765.61,74034.45,Infrastructure,26704.57,47329.88
+FY 22-23,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,154699.69,153861.42,151451.45,Mandatory,118731.74,32719.71
+FY 22-23,Ministry of Housing and Urban Affairs,Department of Urban Affairs,Infrastructure & Transport,40205.08,41921.48,38468.15,Developmental Scheme,17158.4,21309.75
+FY 22-23,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,26725.08,25355.07,22205.56,Welfare Scheme,21042.57,1162.99
+FY 22-23,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,30822.44,31906.56,29253.63,Welfare Scheme,28120.74,1132.89
+FY 22-23,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,50698.87,47904.7,47787.29,Strategic Capital,14816.22,32971.07
+FY 22-23,Ministry of Electronics and Information Technology,Department of Electronics & IT,Science & Technology,22385.6,22351.21,19858.96,Developmental,12578.1,7280.86
+FY 23-24,Ministry of Defence,Department of Defence Expenditure,Defence,727147.69,747009.85,721206.14,Mandatory Capital/Developmental,474039.15,247166.99
+FY 23-24,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,208655.0,199043.51,205886.89,Capital/Developmental,20394.75,185492.14
+FY 23-24,Ministry of Railways,Railway Board,Infrastructure & Transport,340675.86,335832.92,341842.63,Capital/Developmental,96624.91,245217.72
+FY 23-24,Ministry of Education,Department of School Education & Literacy,Education,144740.45,139976.94,140262.41,Social Sector Scheme,125169.92,15092.49
+FY 23-24,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,90313.36,90861.11,77282.9,Social Sector Scheme,67508.47,9774.43
+FY 23-24,Ministry of Agriculture and Farmers Welfare,Department of Agriculture & Farmers Welfare,Agriculture,167320.69,163696.59,154226.84,Discretionary Scheme,147658.67,6568.17
+FY 23-24,Ministry of Rural Development,Department of Rural Development,Rural Development,188085.61,169394.22,178791.17,Social Sector Scheme,165044.16,13747.01
+FY 23-24,Ministry of Jal Shakti,Department of Drinking Water and Sanitation,Water & Sanitation,101480.12,101761.11,76345.43,Developmental Scheme,40217.51,36127.92
+FY 23-24,Ministry of Power,Department of Power,Energy,85002.72,78862.47,73644.67,Infrastructure,28861.58,44783.09
+FY 23-24,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,179061.52,179091.42,166324.58,Mandatory,131157.29,35167.29
+FY 23-24,Ministry of Housing and Urban Affairs,Department of Urban Affairs,Infrastructure & Transport,43050.48,41176.26,38574.66,Developmental Scheme,16705.08,21869.58
+FY 23-24,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,29868.03,31029.9,26313.93,Welfare Scheme,25035.05,1278.88
+FY 23-24,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,33378.49,32639.75,29880.06,Welfare Scheme,29179.0,701.06
+FY 23-24,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,53469.99,51756.92,50748.64,Strategic Capital,15171.87,35576.77
+FY 23-24,Ministry of Electronics and Information Technology,Department of Electronics & IT,Science & Technology,24054.41,23687.9,20404.21,Developmental,12320.06,8084.15
+FY 24-25,Ministry of Defence,Department of Defence Expenditure,Defence,743687.65,749589.27,738413.56,Mandatory Capital/Developmental,452699.37,285714.19
+FY 24-25,Ministry of Road Transport and Highways,Department of Roads & Highways,Infrastructure & Transport,222974.97,202007.13,238166.83,Capital/Developmental,32729.52,205437.31
+FY 24-25,Ministry of Railways,Railway Board,Infrastructure & Transport,346152.47,348276.32,340352.85,Capital/Developmental,92166.91,248185.94
+FY 24-25,Ministry of Education,Department of School Education & Literacy,Education,147439.07,147595.76,130331.93,Social Sector Scheme,117108.22,13223.71
+FY 24-25,Ministry of Health and Family Welfare,Department of Health & Family Welfare,Health,90500.7,89002.15,84482.71,Social Sector Scheme,73507.25,10975.46
+FY 24-25,Ministry of Agriculture and Farmers Welfare,Department of Agriculture & Farmers Welfare,Agriculture,185326.62,183244.38,181645.35,Discretionary Scheme,169064.72,12580.63
+FY 24-25,Ministry of Rural Development,Department of Rural Development,Rural Development,201815.02,202280.17,199746.15,Social Sector Scheme,175029.44,24716.71
+FY 24-25,Ministry of Jal Shakti,Department of Drinking Water and Sanitation,Water & Sanitation,105625.91,99966.08,98006.85,Developmental Scheme,55416.26,42590.59
+FY 24-25,Ministry of Power,Department of Power,Energy,89058.91,89225.02,78086.24,Infrastructure,26816.75,51269.49
+FY 24-25,Ministry of Home Affairs,Police & Internal Security,Internal Security & Administration,190510.74,191201.15,188358.66,Mandatory,144793.55,43565.11
+FY 24-25,Ministry of Housing and Urban Affairs,Department of Urban Affairs,Infrastructure & Transport,44657.77,44846.32,41508.21,Developmental Scheme,19697.81,21810.4
+FY 24-25,Ministry of Social Justice and Empowerment,Department of Social Justice,Social Welfare,32706.8,33323.61,29270.85,Welfare Scheme,27344.97,1925.88
+FY 24-25,Ministry of Women and Child Development,Department of Women & Child Development,Social Welfare,33738.07,33047.92,29455.94,Welfare Scheme,28563.08,892.86
+FY 24-25,Department of Atomic Energy,Nuclear Power & Research,Science & Technology,58245.06,54685.07,49755.86,Strategic Capital,15807.6,33948.26
+FY 24-25,Ministry of Electronics and Information Technology,Department of Electronics & IT,Science & Technology,26582.91,27967.95,23075.35,Developmental,14455.83,8619.52

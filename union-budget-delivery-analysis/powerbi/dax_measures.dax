@@ -1,0 +1,191 @@
+// =============================================================================
+// Power BI DAX Measure Library: Union Budget Delivery Analysis
+// Author: Data Analytics Team
+// Architecture: Star Schema (Fact_Budget, Dim_Date, Dim_Ministry)
+// Fiscal Calendar: April 1 to March 31
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// TABLE 1: [01_Core_Aggregations]
+// -----------------------------------------------------------------------------
+
+Total Budget = 
+SUM(Fact_Budget[Budget_Estimate])
+
+Total Revised Estimate = 
+SUM(Fact_Budget[Revised_Estimate])
+
+Total Actual Expenditure = 
+SUM(Fact_Budget[Actual_Expenditure])
+
+Total Capital Expenditure = 
+SUM(Fact_Budget[Capital_Expenditure])
+
+Total Revenue Expenditure = 
+SUM(Fact_Budget[Revenue_Expenditure])
+
+
+// -----------------------------------------------------------------------------
+// TABLE 2: [02_Delivery_Metrics]
+// -----------------------------------------------------------------------------
+
+Delivery Gap = 
+[Total Budget] - [Total Actual Expenditure]
+
+Delivery Gap % = 
+DIVIDE(
+    [Delivery Gap], 
+    [Total Budget], 
+    0
+)
+
+Delivery Ratio = 
+DIVIDE(
+    [Total Actual Expenditure], 
+    [Total Budget], 
+    0
+)
+
+Delivery Ratio % = 
+FORMAT([Delivery Ratio], "0.00%")
+
+Budget Vs Actual Variance = 
+DIVIDE(
+    [Total Actual Expenditure] - [Total Budget], 
+    [Total Budget], 
+    0
+)
+
+
+// -----------------------------------------------------------------------------
+// TABLE 3: [03_Capital_Vs_Revenue]
+// -----------------------------------------------------------------------------
+
+Capital Expenditure Share = 
+DIVIDE(
+    [Total Capital Expenditure], 
+    [Total Actual Expenditure], 
+    0
+)
+
+Revenue Expenditure Share = 
+DIVIDE(
+    [Total Revenue Expenditure], 
+    [Total Actual Expenditure], 
+    0
+)
+
+
+// -----------------------------------------------------------------------------
+// TABLE 4: [04_Sector_Shares_Reprioritisation]
+// -----------------------------------------------------------------------------
+
+Sector Share = 
+DIVIDE(
+    [Total Actual Expenditure], 
+    CALCULATE(
+        [Total Actual Expenditure], 
+        ALL(Dim_Ministry[Sector])
+    ), 
+    0
+)
+
+Beginning Period Sector Share = 
+CALCULATE(
+    [Sector Share], 
+    Dim_Date[Financial_Year] = "FY 2005-06"
+)
+
+Ending Period Sector Share = 
+CALCULATE(
+    [Sector Share], 
+    Dim_Date[Financial_Year] = "FY 2024-25"
+)
+
+Sector Share Change = 
+[Ending Period Sector Share] - [Beginning Period Sector Share]
+
+Beginning Period Actual Expenditure = 
+CALCULATE(
+    [Total Actual Expenditure], 
+    Dim_Date[Financial_Year] = "FY 2005-06"
+)
+
+Ending Period Actual Expenditure = 
+CALCULATE(
+    [Total Actual Expenditure], 
+    Dim_Date[Financial_Year] = "FY 2024-25"
+)
+
+20-Year CAGR = 
+VAR StartVal = [Beginning Period Actual Expenditure]
+VAR EndVal = [Ending Period Actual Expenditure]
+VAR NumYears = 19
+RETURN
+IF(
+    ISBLANK(StartVal) || StartVal <= 0, 
+    BLANK(), 
+    POWER(DIVIDE(EndVal, StartVal, 0), DIVIDE(1, NumYears, 0)) - 1
+)
+
+
+// -----------------------------------------------------------------------------
+// TABLE 5: [05_Time_Intelligence]
+// -----------------------------------------------------------------------------
+
+Previous Year Budget = 
+CALCULATE(
+    [Total Budget], 
+    SAMEPERIODLASTYEAR(Dim_Date[Date_Column])
+)
+
+Previous Year Actual = 
+CALCULATE(
+    [Total Actual Expenditure], 
+    SAMEPERIODLASTYEAR(Dim_Date[Date_Column])
+)
+
+Budget YoY Growth = 
+VAR PrevBE = [Previous Year Budget]
+VAR CurrBE = [Total Budget]
+RETURN
+IF(
+    ISBLANK(PrevBE) || PrevBE == 0, 
+    BLANK(), 
+    DIVIDE(CurrBE - PrevBE, PrevBE, 0)
+)
+
+Actual YoY Growth = 
+VAR PrevActual = [Previous Year Actual]
+VAR CurrActual = [Total Actual Expenditure]
+RETURN
+IF(
+    ISBLANK(PrevActual) || PrevActual == 0, 
+    BLANK(), 
+    DIVIDE(CurrActual - PrevActual, PrevActual, 0)
+)
+
+3-Year Moving Avg Delivery Ratio = 
+AVERAGEX(
+    DATESINPERIOD(Dim_Date[Date_Column], MAX(Dim_Date[Date_Column]), -3, YEAR),
+    [Delivery Ratio]
+)
+
+
+// -----------------------------------------------------------------------------
+// TABLE 6: [06_Dynamic_Title_Measures]
+// -----------------------------------------------------------------------------
+
+Selected Ministry Subtitle = 
+IF(
+    ISFILTERED(Dim_Ministry[Ministry]), 
+    "Selected Ministry: " & SELECTEDVALUE(Dim_Ministry[Ministry], "All Ministries"), 
+    "Showing All 15 Key Union Ministries"
+)
+
+Selected Sector Subtitle = 
+IF(
+    ISFILTERED(Dim_Ministry[Sector]), 
+    "Selected Sector: " & SELECTEDVALUE(Dim_Ministry[Sector], "All Sectors"), 
+    "Showing All 10 Macro Sectors"
+)
